@@ -1,5 +1,3 @@
-FERS integration into EUDAQ
-
 # How to setup multiple IP on the same internet interface (PC)
 
 NOTE: both FERS and secondary PC IP MUST be like 192.168.50.x, that is, local network type
